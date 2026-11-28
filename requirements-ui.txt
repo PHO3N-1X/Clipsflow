@@ -1,0 +1,4 @@
+# Fail rather than compile any dependency from source.
+--only-binary=:all:
+flet[desktop]==0.28.3
+imageio-ffmpeg==0.6.0

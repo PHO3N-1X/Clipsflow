@@ -1,0 +1,6 @@
+# Desktop, FFmpeg executable, and CPU transcription for Python 3.11 or 3.12.
+# Install from the project root. Every dependency must have a compatible wheel.
+--only-binary=:all:
+-r requirements-ui.txt
+-c constraints.txt
+./wheels/openai_whisper-20250625-py3-none-any.whl

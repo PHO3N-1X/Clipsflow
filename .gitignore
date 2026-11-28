@@ -1,0 +1,54 @@
+# Local Python environments, generated desktop client, build and test caches
+.venv/
+venv/
+.runtime/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.DS_Store
+Thumbs.db
+
+# Per-user styles, settings and machine-specific QA evidence
+brand_presets.json
+brand_presets.json.lock
+*.local.json
+.env
+.env.local
+/BUG_HUNT_REPORT.md
+/CLIPSFLOW_AUDIT_REPORT.md
+/VERIFICATION.md
+
+# Offline user-provisioned dependencies and checkpoints
+/wheelhouse/
+/wheels/*
+!/wheels/PROVENANCE.md
+!/wheels/openai_whisper-20250625-py3-none-any.whl
+*.pt
+*.pth
+*.safetensors
+.cache/
+
+# Scratch inputs, session data and exported media
+.clipsflow-*
+clipsflow-session-*/
+clipsflow-preview-*/
+clipsflow-playback-*/
+clipsflow-transcribe-*/
+tmp/
+scratch/
+*.log
+*.wav
+*.srt
+*.ass
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.mkv
+*.avi
+*.webm
